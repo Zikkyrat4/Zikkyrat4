@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 SRE/DevOps engineer<br>
+🌱 DevSecOps engineer/AppSec<br>
 
 
 ## 🌐 Socials:
